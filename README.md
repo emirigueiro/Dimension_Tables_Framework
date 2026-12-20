@@ -1,6 +1,6 @@
 # Dimension Tables Framework
 
-Framework basado en un notebook de Databricks para ingestar tablas maestras o dimensiones desde archivos Excel hacia tablas Delta.
+Framework basado en un notebook para ingestar tablas dimensionales desde archivos Excel hacia tablas versionadas con auditoria.
 
 El flujo lee una hoja de cálculo, normaliza los nombres de columnas, valida la clave primaria y aplica una estrategia de carga configurable:
 
